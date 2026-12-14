@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.astro/
+.wrangler/
+.env
+.env.*
+.DS_Store
+*.log
+
+# Assets grandes que ficam no Supabase Storage, não no Git
+*.pdf
+*.mp4
+*.docx
+*.pptx
